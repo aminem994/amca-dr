@@ -1,0 +1,9 @@
+# Versions used for the paper (Kaggle image, December 2026)
+tensorflow==2.21.*
+keras==3.13.*
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python-headless
+matplotlib

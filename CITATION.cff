@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "AMCA: depth truncation of pretrained CNNs for efficient diabetic retinopathy screening"
+authors:
+  - family-names: Boukadoum
+    given-names: Omar
+  - family-names: Benblidia
+    given-names: Nadjia
+  - family-names: Khalfi
+    given-names: Ali
+  - family-names: Boudjemaa
+    given-names: Mohamed Amine
+  - family-names: Bensoultane
+    given-names: Abderrahim Kada
+license: MIT
+preferred-citation:
+  type: article
+  title: "Feature Extraction and Network Cutting for Efficient Diabetic Retinopathy Analysis"
+  authors:
+    - family-names: Boukadoum
+      given-names: Omar
+    - family-names: Benblidia
+      given-names: Nadjia
+    - family-names: Khalfi
+      given-names: Ali
+    - family-names: Boudjemaa
+      given-names: Mohamed Amine
+    - family-names: Bensoultane
+      given-names: Abderrahim Kada
+  journal: "Arabian Journal for Science and Engineering"
+  year: 2026

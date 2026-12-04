@@ -1,0 +1,4 @@
+rule,n_detected,n_valid,n_probed,n_feasible,winner_cut,winner_layer,winner_layer_type,winner_flops_red,winner_test_auc,mean_val_auc_probed
+liveness,64,38,12,9,91,expanded_conv_7_add,Add,57.32435254279626,0.9950086576827524,0.9938765935417072
+name,10,8,8,6,91,expanded_conv_7_add,Add,57.32435254279626,0.9949371376947979,0.9922496845272762
+uniform,186,129,12,9,109,expanded_conv_9_add,Add,51.64224113369198,0.9955732891666038,0.9935545484695528

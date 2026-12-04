@@ -1,0 +1,25 @@
+task,backbone,dataset,n,n_pos,model,auc,sens_aptos_thr,spec_aptos_thr,sens_loo_recal,spec_loo_recal
+any,EfficientNetB0,IDRiD,516,348,baseline,"0.9010 [0.8754, 0.9248]",0.911,0.583,0.733,0.899
+any,EfficientNetB0,IDRiD,516,348,AMCA cut 132,"0.8750 [0.8461, 0.9020]",0.931,0.452,0.672,0.923
+any,EfficientNetB0,Messidor2,1744,727,baseline,"0.7743 [0.7520, 0.7965]",0.389,0.952,0.558,0.848
+any,EfficientNetB0,Messidor2,1744,727,AMCA cut 132,"0.7400 [0.7167, 0.7632]",0.216,0.99,0.499,0.854
+any,MobileNetV2,IDRiD,516,348,baseline,"0.8838 [0.8558, 0.9108]",0.848,0.679,0.667,0.917
+any,MobileNetV2,IDRiD,516,348,AMCA cut 71,"0.8837 [0.8549, 0.9102]",0.943,0.488,0.649,0.958
+any,MobileNetV2,Messidor2,1744,727,baseline,"0.7305 [0.7064, 0.7552]",0.231,0.984,0.52,0.834
+any,MobileNetV2,Messidor2,1744,727,AMCA cut 71,"0.7605 [0.7383, 0.7825]",0.117,0.999,0.641,0.732
+any,MobileNetV3Large,IDRiD,516,348,baseline,"0.8800 [0.8514, 0.9063]",0.92,0.524,0.739,0.863
+any,MobileNetV3Large,IDRiD,516,348,AMCA cut 91,"0.8710 [0.8410, 0.8991]",0.902,0.518,0.675,0.905
+any,MobileNetV3Large,Messidor2,1744,727,baseline,"0.7687 [0.7457, 0.7912]",0.341,0.969,0.531,0.848
+any,MobileNetV3Large,Messidor2,1744,727,AMCA cut 91,"0.6635 [0.6381, 0.6897]",0.083,0.994,0.501,0.724
+any,MobileNetV3Small,IDRiD,516,348,baseline,"0.8818 [0.8533, 0.9083]",0.894,0.548,0.736,0.833
+any,MobileNetV3Small,IDRiD,516,348,AMCA cut 93,"0.8583 [0.8265, 0.8886]",0.931,0.452,0.647,0.929
+any,MobileNetV3Small,Messidor2,1744,727,baseline,"0.6933 [0.6698, 0.7192]",0.143,0.993,0.42,0.697
+any,MobileNetV3Small,Messidor2,1744,727,AMCA cut 93,"0.7114 [0.6871, 0.7365]",0.037,0.999,0.534,0.696
+any,DenseNet121,IDRiD,516,348,baseline,"0.8838 [0.8542, 0.9105]",0.931,0.542,0.687,0.887
+any,DenseNet121,IDRiD,516,348,AMCA cut 87,"0.8848 [0.8571, 0.9110]",0.96,0.381,0.687,0.929
+any,DenseNet121,Messidor2,1744,727,baseline,"0.7751 [0.7532, 0.7971]",0.338,0.969,0.56,0.872
+any,DenseNet121,Messidor2,1744,727,AMCA cut 87,"0.7170 [0.6927, 0.7412]",0.096,0.994,0.53,0.786
+referable,MobileNetV3Large,IDRiD,516,323,baseline,"0.8828 [0.8530, 0.9093]",0.65,0.933,0.721,0.85
+referable,MobileNetV3Large,IDRiD,516,323,AMCA cut 121,"0.8820 [0.8527, 0.9095]",0.789,0.813,0.771,0.87
+referable,MobileNetV3Large,Messidor2,1744,457,baseline,"0.7761 [0.7494, 0.8030]",0.337,0.973,0.56,0.878
+referable,MobileNetV3Large,Messidor2,1744,457,AMCA cut 121,"0.7385 [0.7092, 0.7671]",0.37,0.941,0.538,0.806

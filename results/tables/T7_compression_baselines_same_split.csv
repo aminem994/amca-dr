@@ -1,0 +1,25 @@
+method,test_auc,sens,spec,fn,gflops,params_M,size_mb,cpu1_ms,note
+MNV3-L full (baseline),"0.9986 [0.9964, 0.9999]",0.997,0.975,1,0.443497112,2.997313,11.433841705322266,7.0042529999909675,
+MNV3-L AMCA cut 91,"0.9950 [0.9909, 0.9982]",0.973,0.978,10,0.189265264,0.132345,0.5048561096191406,3.4619860000475455,
+MNV3-L full + TFLite fp16,"0.9986 [0.9964, 0.9999]",0.997,0.975,1,,,5.758045196533203,6.925700500005405,"post-training quantization, size = .tflite file"
+MNV3-L full + TFLite dyn,"0.9983 [0.9958, 0.9999]",0.997,0.953,1,,,3.153228759765625,14.022242499777349,"post-training quantization, size = .tflite file"
+MNV3-L full + TFLite int8,"0.8449 [0.8195, 0.8690]",0.965,0.71,13,,,3.3503494262695312,30.859913499853064,"post-training quantization, size = .tflite file"
+MNV3-L AMCA + TFLite fp16,"0.9950 [0.9910, 0.9981]",0.973,0.978,10,,,0.2889518737792969,3.5697874998277257,"post-training quantization, size = .tflite file"
+MNV3-L AMCA + TFLite dyn,"0.9950 [0.9910, 0.9981]",0.973,0.978,10,,,0.19366455078125,8.657265500005451,"post-training quantization, size = .tflite file"
+MNV3-L AMCA + TFLite int8,"0.7283 [0.7018, 0.7550]",0.981,0.474,7,,,0.22196197509765625,16.206733500212067,"post-training quantization, size = .tflite file"
+MNV3-S full (baseline),"0.9966 [0.9923, 0.9994]",0.992,0.978,3,0.11598196,0.939697,3.5846595764160156,2.473350499940352,
+MNV3-S AMCA cut 93,"0.9935 [0.9876, 0.9980]",0.986,0.967,5,0.067996968,0.164721,0.6283607482910156,1.5142590000323253,
+MNV3-S full + TFLite fp16,"0.9966 [0.9923, 0.9994]",0.992,0.978,3,,,1.8519630432128906,2.151063499695738,"post-training quantization, size = .tflite file"
+MNV3-S full + TFLite dyn,"0.9959 [0.9914, 0.9991]",0.989,0.972,4,,,1.0780563354492188,4.5318089996726485,"post-training quantization, size = .tflite file"
+MNV3-S full + TFLite int8,"0.9779 [0.9688, 0.9865]",0.908,0.967,34,,,1.179473876953125,12.780755499989027,"post-training quantization, size = .tflite file"
+MNV3-S AMCA + TFLite fp16,"0.9935 [0.9877, 0.9980]",0.986,0.969,5,,,0.3544120788574219,1.3931429994045175,"post-training quantization, size = .tflite file"
+MNV3-S AMCA + TFLite dyn,"0.9919 [0.9853, 0.9971]",0.984,0.961,6,,,0.23281097412109375,3.011307000178931,"post-training quantization, size = .tflite file"
+MNV3-S AMCA + TFLite int8,"0.9791 [0.9707, 0.9869]",0.93,0.939,26,,,0.26450347900390625,8.724943499601068,"post-training quantization, size = .tflite file"
+MNV2 full (baseline),"0.9973 [0.9943, 0.9995]",0.986,0.972,5,0.612663488,2.259265,8.618412017822266,7.707885501076817,
+MNV2 AMCA cut 71,"0.9962 [0.9922, 0.9990]",0.989,0.972,4,0.272762432,0.136961,0.5224647521972656,4.030902000522474,
+MNV3-S + KD from MNV3-L,"0.9974 [0.9943, 0.9996]",0.995,0.958,2,0.11598196,0.939697,3.5846595764160156,2.366188000451075,
+MNV3-L L1 filter pruning 50% of expand filters,"0.9615 [0.9471, 0.9752]",0.886,0.925,42,0.24888636,2.336893,8.914539337158203,7.484961499358178,effective FLOPs/params after physical removal; latency measured on masked (dense) model
+MNV3-L L1 filter pruning 75% of expand filters,"0.9389 [0.9213, 0.9559]",0.884,0.9,43,0.151580984,2.006683,7.654888153076172,7.588831498651416,effective FLOPs/params after physical removal; latency measured on masked (dense) model
+MNV2 α=0.5 (width multiplier),"0.9962 [0.9914, 0.9994]",0.992,0.975,3,0.199160272,0.707505,2.6989173889160156,3.3383544996468117,
+MNV3-L α=0.75 (width multiplier),"0.9983 [0.9958, 0.9998]",0.995,0.964,2,0.318118256,1.809457,6.902530670166016,5.7057110007008305,
+MNV3-S α=0.75 (width multiplier),"0.9964 [0.9921, 0.9994]",0.992,0.975,3,0.089409296,0.583593,2.2262306213378906,1.910097500513075,
